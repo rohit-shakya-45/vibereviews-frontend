@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "productName": "Art Plate",
+    "user": "Nikita S.",
+    "rating": 5,
+    "text": "The Mandala wall art plate is beautiful...",
+    "verified": true,
+    "isCarousel": true,
+    "images": [
+      "http://localhost:5000/uploads/review1-1.jpg",
+      "http://localhost:5000/uploads/review1-2.jpg",
+      "http://localhost:5000/uploads/review1-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "productName": "Painting",
+    "user": "Rashmika K.",
+    "rating": 5,
+    "text": "It's a fabulous addition to my room!",
+    "verified": true,
+    "isCarousel": true,
+    "images": [
+      "http://localhost:5000/uploads/review2-1.jpg",
+      "http://localhost:5000/uploads/review2-2.jpg",
+      "http://localhost:5000/uploads/review2-3.jpg"
+    ]
+  }
+]
