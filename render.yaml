@@ -1,0 +1,7 @@
+buildCommand: npm run build
+startCommand: serve -s build
+
+routes:
+  - type: rewrite
+    source: /.*      # Match all client-side routes
+    destination: /index.html
